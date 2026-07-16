@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>РР»СЊРЇРЎРґР°Р» вЂ” СЃР±РѕСЂ РґРѕРјР°С€РЅРёС… Р·Р°РґР°РЅРёР№</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Outfit',sans-serif;background:#0f0c29;background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);color:#e8e8f0;min-height:100vh;display:flex;flex-direction:column;align-items:center}
+.container{max-width:720px;width:100%;padding:40px 24px;display:flex;flex-direction:column;gap:28px}
+header{text-align:center;padding:20px 0}
+header h1{font-size:42px;font-weight:800;letter-spacing:-.5px;margin-bottom:6px;background:linear-gradient(135deg,#7c5cfc,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+header p{color:rgba(255,255,255,.55);font-size:16px;line-height:1.5}
+.cards{display:flex;flex-direction:column;gap:16px}
+.card{background:rgba(255,255,255,.06);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:28px 32px;box-shadow:0 20px 60px rgba(0,0,0,.3);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 24px 72px rgba(0,0,0,.4)}
+.card h2{font-size:20px;font-weight:600;margin-bottom:8px;display:flex;align-items:center;gap:10px}
+.card p{color:rgba(255,255,255,.6);font-size:14px;line-height:1.6;margin-bottom:16px}
+.card .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.tag{background:rgba(124,92,252,.2);border:1px solid rgba(124,92,252,.3);border-radius:20px;padding:4px 12px;font-size:11px;color:#a78bfa}
+.dl-row{display:flex;gap:10px;flex-wrap:wrap}
+.dl-btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:12px;font-size:14px;font-weight:600;text-decoration:none;transition:all .2s;font-family:inherit}
+.dl-btn.primary{background:#7c5cfc;color:#fff;box-shadow:0 4px 16px rgba(124,92,252,.3)}
+.dl-btn.primary:hover{background:#6a4ae0;transform:translateY(-1px);box-shadow:0 6px 24px rgba(124,92,252,.4)}
+.dl-btn.secondary{background:rgba(255,255,255,.08);color:#e8e8f0;border:1px solid rgba(255,255,255,.15)}
+.dl-btn.secondary:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25)}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:4px}
+.feature{background:rgba(255,255,255,.04);border-radius:14px;padding:16px;text-align:center}
+.feature .icon{font-size:28px;margin-bottom:6px}
+.feature .label{font-size:12px;font-weight:600;color:rgba(255,255,255,.7)}
+footer{text-align:center;padding:20px 0;color:rgba(255,255,255,.3);font-size:12px}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>рџ“љ РР»СЊРЇРЎРґР°Р»</h1>
+    <p>РЎР±РѕСЂ РґРѕРјР°С€РЅРёС… Р·Р°РґР°РЅРёР№ С‡РµСЂРµР· Р»РѕРєР°Р»СЊРЅСѓСЋ СЃРµС‚СЊ.<br>Р—Р°РіСЂСѓР¶Р°Р№С‚Рµ С„РѕС‚Рѕ Рё С„Р°Р№Р»С‹ СЃ С‚РµР»РµС„РѕРЅР° вЂ” СѓС‡РёС‚РµР»СЊ РїРѕР»СѓС‡Р°РµС‚ ZIP.</p>
+  </header>
+
+  <div class="cards">
+    <div class="card">
+      <h2>рџ“¦ Portable</h2>
+      <p>Р—Р°РїСѓСЃРєР°РµС‚СЃСЏ Р±РµР· СѓСЃС‚Р°РЅРѕРІРєРё. РћС‚РєСЂРѕР№С‚Рµ exe вЂ” СѓС‡РµРЅРёРєРё Р·Р°С…РѕРґСЏС‚ РїРѕ QR.<br>Р¤Р°Р№Р»С‹ СЃРѕС…СЂР°РЅСЏСЋС‚СЃСЏ, ZIP СЃРєР°С‡РёРІР°РµС‚СЃСЏ РѕРґРЅРёРј РєР»РёРєРѕРј.</p>
+      <div class="dl-row">
+        <a class="dl-btn primary" href="#">в¬‡ РЎРєР°С‡Р°С‚СЊ (Portable, ~17 РњР‘)</a>
+      </div>
+    </div>
+
+    <div class="card" style="opacity:.5;pointer-events:none">
+      <h2>вљ™пёЏ NSIS Installer</h2>
+      <p>РџРѕР»РЅРѕС†РµРЅРЅР°СЏ СѓСЃС‚Р°РЅРѕРІРєР° СЃ РёРєРѕРЅРєРѕР№ РІ РјРµРЅСЋ РџСѓСЃРє Рё Р°СЃСЃРѕС†РёР°С†РёРµР№ С„Р°Р№Р»РѕРІ.</p>
+      <div class="dl-row">
+        <a class="dl-btn secondary" href="#">РЎРєРѕСЂРѕ</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>рџ’Ў РљР°Рє СЌС‚Рѕ СЂР°Р±РѕС‚Р°РµС‚</h2>
+      <div class="features">
+        <div class="feature"><div class="icon">рџ”‘</div><div class="label">PIN-РєРѕРґ</div></div>
+        <div class="feature"><div class="icon">рџ“±</div><div class="label">QR РґР»СЏ С‚РµР»РµС„РѕРЅР°</div></div>
+        <div class="feature"><div class="icon">рџ“¦</div><div class="label">ZIP Р°СЂС…РёРІ</div></div>
+        <div class="feature"><div class="icon">рџЋЁ</div><div class="label">РўРµРјС‹ РѕС„РѕСЂРјР»РµРЅРёСЏ</div></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    РР»СЊРЇРЎРґР°Р» вЂ” С‡Р°СЃС‚СЊ СЌРєРѕСЃРёСЃС‚РµРјС‹ РР»СЊРЇРєР»Р°СЃСЃ
+  </footer>
+</div>
+</body>
+</html>
